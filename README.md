@@ -2,7 +2,7 @@
 
 <h1 align="center">Hi 👋, I'm Sri Ram</h1>
 
-Senior AI Engineer in Hyderabad with 3+ years building production agentic systems and hybrid RAG pipelines for enterprise clients in retail, publishing, pharmaceuticals and food ingredients manufacturing.
+Senior AI Engineer with 3+ years building production agentic systems and hybrid RAG pipelines for enterprise clients in retail, publishing, pharmaceuticals and food ingredients manufacturing.
 
 I specialize in multi-agent orchestration, hybrid retrieval, and the evaluation, guardrail and cost-optimization work that keeps LLM systems reliable in production. I currently lead 10+ engineers, from solution design through to production handover.
 
