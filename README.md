@@ -1,33 +1,42 @@
 ![banner](https://github.com/isri-ram/isri-ram/assets/81283720/2b1310ad-65fe-424f-bf9d-88f1e8645c16)
 
-<h1 align="center">Hi 👋, I'm Sri Ram M S</h1>
-<p>
-A final year student at Karunya University, Coimbatore with a passion for turning data into insights and solving real-world challenges through technology. My journey in the realm of computer science has led me to delve into the fascinating worlds of computer vision, data science, machine learning, and deep learning.
+<h1 align="center">Hi 👋, I'm Sri Ram</h1>
 
-As a curious mind with an appetite for learning, I've embarked on various projects that reflect my dedication to these domains. From creating innovative computer vision applications that can interpret and analyze images, to diving into the intricate world of data science to uncover hidden patterns and trends, my projects embody my commitment to exploring the frontiers of technology.
+Senior AI Engineer in Hyderabad with 3+ years building production agentic systems and hybrid RAG pipelines for enterprise clients in retail, publishing, pharmaceuticals and food ingredients manufacturing.
 
-Currently, I'm fine-tuning my skills in Data Science, pushing the boundaries of what's possible in the realm of artificial intelligence. With each project I undertake, I aim not only to build powerful solutions but also to understand the underlying principles that drive them and propose an impactful solution.
+I specialize in multi-agent orchestration, hybrid retrieval, and the evaluation, guardrail and cost-optimization work that keeps LLM systems reliable in production. I currently lead 10+ engineers, from solution design through to production handover.
 
-I believe that the most remarkable innovations arise at the intersection of different fields, and I'm excited to contribute my skills to this dynamic landscape. Join me on this exciting journey of continuous learning and innovation!
+- 💬 Ask me about **AI agents, RAG, LLM evals, and cutting inference costs**
+- 📫 How to reach me: **sriram.mssn@gmail.com**
 
-Feel free to connect with me to explore opportunities for collaboration, share insights, or simply have a chat about the exciting world of technology.
+### What I've built at work
 
-"Embrace the challenge, harness the data, and let's shape the future together." - Sri Ram
+- **Spreadsheet RAG platform:** conversational analytics across 5K+ enterprise spreadsheets, built on LangGraph with AlloyDB SQL filtering, vector search and reranking. Answers cite their sources, and unsupported queries are refused.
+- **Query-routed retrieval agents:** separate agents for lookup, comparison and analytical questions. Prompt caching and model-tier routing cut inference cost by 35%.
+- **Hybrid RAG product search:** natural language search and replacement discovery over a 31K-product catalog, using BigQuery, AlloyDB and ScaNN.
+- **Incident triage agents:** a multi-agent system using Google ADK, MCP and A2A over 2TB+ of cloud logs, with human approval before destructive fixes. It halved mean time to resolution.
+- **AI-assisted ETL for retail sales data:** PySpark, Kafka and a RAG-based schema mapping layer that took retailer onboarding from 1 week to under 2 hours.
+- **Handwritten form extraction:** a multi-agent pipeline with vLLM and OCR that reached 95% extraction accuracy on pharmaceutical forms.
 
-- 🔭 I’m currently working on **A web extension to help the visually impaired use the internet as we do!**
+### Earlier projects
 
-- 🌱 I’m currently learning **Data Structure and Algorithm along with new ML advancements**
+- [**WebSight**](https://github.com/isri-ram/WebSight): browser extension that describes images for visually impaired users
+- [**Navi-Touch**](https://github.com/isri-ram/NAVI-TOUCH-Intel-OneAPI-Hackathon): assistive navigation hardware for the blind, using Jetson Nano and Arduino with pedestrian detection (Intel oneAPI hackathon)
+- [**Building Crack Detection**](https://github.com/isri-ram/IITM-Building-Crack-Detection): modified ResNet50 that finds cracks in concrete from images and video (IIT Madras Shaastra hackathon)
 
-- 💬 Ask me about **Machine Learning, Deep Learning, Data Science, and Computer Vision**
+### Skills
 
-- 📫 How to reach me **sriram.mssn@gmail.com**
+- **AI frameworks:** LangGraph, LangChain, LlamaIndex, Google ADK, MCP, A2A, Hugging Face
+- **Evaluation and observability:** RAGAS, LangSmith, LLM-as-judge, regression testing
+- **Data and vector stores:** AlloyDB, Pinecone, Weaviate, FAISS, BigQuery, Postgres, Redis, Azure Data Lake
+- **Backend and cloud:** FastAPI, async Python, Celery, Kafka, Docker, Kubernetes, GCP, Azure
+- **Languages:** Python, SQL
 
-- ⚡ Fun fact **I'm a Steve Jobs fan**
-</p>
+### Education
+
+B.Tech in Artificial Intelligence and Data Science, Karunya Institute of Technology and Sciences, Coimbatore (2020–2024)
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/sriramms" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg" alt="sriramms" height="30" width="40" /></a><a href="https://twitter.com/isriram_6"><img align="center" src="https://static.dezeen.com/uploads/2023/07/x-logo-twitter-elon-musk_dezeen_2364_col_0-1.jpg" height="30" width="40"/></a>
+<a href="https://linkedin.com/in/sriramms" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg" alt="sriramms" height="30" width="40" /></a><a href="https://twitter.com/isriram_6"><img align="center" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/twitter/twitter-original.svg" alt="X (Twitter)" height="30" width="40"/></a>
 </p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a>  <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a><a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> </p>
